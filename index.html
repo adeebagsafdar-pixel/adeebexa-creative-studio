@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Adeebexa Digital — creative posters, advertisements, YouTube thumbnails and social media designs.">
+
+<title>Adeebexa Digital | Creative Design Studio</title>
+
+<style>
+
+/* GENERAL DESIGN */
+
+:root {
+    --bg: #0d1020;
+    --panel: #171b30;
+    --text: #f7f7ff;
+    --muted: #b5bad0;
+    --purple: #9b8cff;
+    --pink: #ff9fcb;
+    --cyan: #8be5e2;
+    --border: rgba(255,255,255,.12);
+    --shadow: 0 22px 70px rgba(0,0,0,.28);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background:
+    radial-gradient(circle at 12% 5%, rgba(155,140,255,.18), transparent 27rem),
+    radial-gradient(circle at 95% 28%, rgba(255,159,203,.12), transparent 24rem),
+    var(--bg);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, 91%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(13,16,32,.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.brand {
+    font-size: 1.05rem;
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+.brand span {
+    color: var(--pink);
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+.navlinks a:hover {
+    color: var(--cyan);
+}
+
+.nav-cta {
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: var(--purple);
+    color: #111326;
+    font-weight: 800;
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding: 92px 0 82px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.pill {
+    display: inline-flex;
+    padding: 8px 13px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--cyan);
+    background: rgba(139,229,226,.07);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+h1 {
+    margin: 22px 0 18px;
+    font-size: clamp(3rem, 7vw, 5.7rem);
+    line-height: .99;
+    letter-spacing: -3.5px;
+}
+
+h1 .gradient {
+    background: linear-gradient(100deg, var(--pink), var(--purple), var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-copy {
+    max-width: 590px;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.button-row {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 20px;
+    border-radius: 12px;
+    font-weight: 850;
+}
+
+.btn-main {
+    background: linear-gradient(100deg, var(--pink), var(--purple));
+    color: #17152a;
+}
+
+.btn-ghost {
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: rgba(255,255,255,.04);
+}
+
+/* HERO ART */
+
+.visual {
+    min-height: 390px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    background: linear-gradient(145deg, rgba(255,255,255,.1), rgba(255,255,255,.025));
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.visual:before,
+.visual:after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+}
+
+.visual:before {
+    width: 210px;
+    height: 210px;
+    background: var(--pink);
+    right: -55px;
+    top: -55px;
+}
+
+.visual:after {
+    width: 170px;
+    height: 170px;
+    background: var(--cyan);
+    left: -60px;
+    bottom: -65px;
+}
+
+.art-card {
+    position: relative;
+    z-index: 1;
+    min-height: 348px;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(145deg, #29224e, #6655a7 58%, #b67aab);
+    transform: rotate(-2deg);
+    border: 1px solid rgba(255,255,255,.2);
+}
+
+.art-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: .75rem;
+    font-weight: 800;
+}
+
+.art-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 950;
+    line-height: .94;
+}
+
+.art-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #f7e8ff;
+    font-size: .8rem;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 76px 0;
+}
+
+.section-label {
+    color: var(--cyan);
+    font-size: .76rem;
+    font-weight: 900;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+}
+
+h2 {
+    margin: 8px 0 12px;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    line-height: 1.08;
+}
+
+.section-intro {
+    max-width: 660px;
+    color: var(--muted);
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-top: 30px;
+}
+
+.service {
+    padding: 23px;
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    background: rgba(255,255,255,.045);
+    min-height: 190px;
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: rgba(155,140,255,.15);
+    font-size: 1.45rem;
+    margin-bottom: 16px;
+}
+
+.service h3 {
+    margin: 0 0 7px;
+}
+
+.service p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+/* PORTFOLIO */
+
+.portfolio-section {
+    background: rgba(255,255,255,.025);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-top: 30px;
+}
+
+.portfolio-tile {
+    min-height: 220px;
+    border-radius: 20px;
+    padding: 21px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+.portfolio-tile img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.portfolio-tile:nth-child(1) {
+    background: linear-gradient(145deg,#124b4a,#3a9b8c);
+}
+
+.portfolio-tile:nth-child(2) {
+    background: linear-gradient(145deg,#30204f,#8665bd);
+}
+
+.portfolio-tile:nth-child(3) {
+    background: linear-gradient(145deg,#63324d,#d37d9c);
+}
+
+.portfolio-tile:nth-child(4) {
+    background: linear-gradient(145deg,#183c62,#568fc4);
+}
+
+.portfolio-tile:nth-child(5) {
+    background: linear-gradient(145deg,#4d472c,#aa9659);
+}
+
+.portfolio-tile:nth-child(6) {
+    background: linear-gradient(145deg,#292c3d,#707b9b);
+}
+
+.portfolio-tip {
+    color: var(--muted);
+    font-size: .85rem;
+    margin-top: 15px;
+}
+
+/* BLACK & RED ORDER FORM */
+
+.order-section {
+    background: #080808;
+    padding: 65px 15px;
+}
+
+.order-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.order-info {
+    color: var(--muted);
+}
+
+.privacy-note {
+    margin-top: 20px;
+    padding: 15px 17px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: rgba(255,255,255,.04);
+    font-size: .9rem;
+}
+
+.form-shell {
+    padding: 28px;
+    border: 1px solid #e60023;
+    border-radius: 18px;
+    background: #151515;
+    box-shadow: 0 0 20px rgba(230,0,35,.20);
+}
+
+.form-shell h3 {
+    margin: 0 0 6px;
+    color: #ff1a35;
+    font-size: 25px;
+}
+
+.form-shell p {
+    color: #cccccc;
+    font-size: .9rem;
+    margin-bottom: 20px;
+}
+
+.form-shell label {
+    display: block;
+    color: white;
+    margin: 13px 0 7px;
+    font-size: 14px;
+}
+
+.form-shell input,
+.form-shell textarea,
+.form-shell select {
+    width: 100%;
+    padding: 13px;
+    background: #242424;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-shell input:focus,
+.form-shell textarea:focus,
+.form-shell select:focus {
+    border-color: #ff1a35;
+}
+
+.form-shell textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-shell input[type="date"] {
+    color-scheme: dark;
+}
+
+.form-shell select option {
+    background: #242424;
+    color: white;
+}
+
+.form-shell button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    background: #e60023;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-shell button:hover {
+    background: #b8001c;
+}
+
+/* CONTACT AND FOOTER */
+
+.contact-strip {
+    padding: 35px 0;
+    text-align: center;
+}
+
+.contact-strip p {
+    color: var(--muted);
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 25px 0;
+    color: var(--muted);
+    font-size: .86rem;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+    .hero-grid,
+    .order-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding-top: 65px;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 540px) {
+    nav {
+        min-height: 66px;
+    }
+
+    .navlinks {
+        gap: 12px;
+        font-size: .78rem;
+    }
+
+    .navlinks a:nth-child(2) {
+        display: none;
+    }
+
+    .nav-cta {
+        padding: 8px 11px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .service-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .visual {
+        min-height: 330px;
+    }
+
+    .art-card {
+        min-height: 290px;
+    }
+
+    .form-shell {
+        padding: 20px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="topbar">
+<div class="container">
+<nav>
+
+<a class="brand" href="#home">
+ADEEBEXA <span>DIGITAL.</span>
+</a>
+
+<div class="navlinks">
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a class="nav-cta" href="#order">Order Now</a>
+</div>
+
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+<div class="container hero-grid">
+
+<div>
+
+<span class="pill">✦ Creative Design Studio</span>
+
+<h1>
+Creative ideas.<br>
+<span class="gradient">Beautiful designs.</span>
+</h1>
+
+<p class="hero-copy">
+Welcome to Adeebexa Digital — a creative space for posters,
+advertisements, YouTube thumbnails, social media posts
+and custom Canva designs.
+</p>
+
+<div class="button-row">
+
+<a class="btn btn-main" href="#order">
+Place an Order ↗️
+</a>
+
+<a class="btn btn-ghost" href="#portfolio">
+Explore My Work
+</a>
+
+</div>
+</div>
+
+<div class="visual">
+<div class="art-card">
+
+<div class="art-top">
+<span>ADEEBEXA DIGITAL</span>
+<span>DESIGN STUDIO / 01</span>
+</div>
+
+<div class="art-title">
+MAKE<br>IT<br>MEMORABLE.
+</div>
+
+<div class="art-bottom">
+<span>YOUR IDEA, VISUALLY<br>BRING IT TO LIFE.</span>
+<b>✦ 2026</b>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<div class="container">
+
+<div class="section-label">What I can create</div>
+
+<h2>My Design Services</h2>
+
+<p class="section-intro">
+From social media content to promotional graphics,
+share your idea and request a design that fits your needs.
+</p>
+
+<div class="service-grid">
+
+<article class="service">
+<div class="service-icon">📣</div>
+<h3>Posters & Advertisements</h3>
+<p>Event posters, promotional ads, announcements and campaign designs.</p>
+</article>
+
+<article class="service">
+<div class="service-icon">▶️</div>
+<h3>YouTube Thumbnails</h3>
+<p>Clear, engaging thumbnails for videos, lessons and channels.</p>
+</article>
+
+<article class="service">
+<div class="service-icon">📱</div>
+<h3>Social Media Posts</h3>
+<p>Instagram and Facebook posts, stories and carousel graphics.</p>
+</article>
+
+<article class="service">
+<div class="service-icon">🎓</div>
+<h3>Educational Designs</h3>
+<p>Study graphics, educational posters and presentation slides.</p>
+</article>
+
+<article class="service">
+<div class="service-icon">🛍️</div>
+<h3>Business & Product Ads</h3>
+<p>Promotional visuals for small businesses, products and services.</p>
+</article>
+
+<article class="service">
+<div class="service-icon">✨</div>
+<h3>Custom Canva Designs</h3>
+<p>Have another idea? Send the details through the order form.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<section class="portfolio-section" id="portfolio">
+<div class="container">
+
+<div class="section-label">A glimpse of creativity</div>
+
+<h2>Portfolio Highlights</h2>
+
+<p class="section-intro">
+Explore my creative designs and completed projects.
+</p>
+
+<div class="portfolio-grid">
+
+<div class="portfolio-tile">
+<img src="ADMISSION OPEN.png" alt="Admission Design">
+<small>ADMISSION OPEN DESIGN</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Burger Advertisement.jpeg" alt="Burger Advertisement">
+<small>BURGER ADVERTISEMENT</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="COFFEE ADVERTISEMENT (1).png" alt="Coffee Advertisement">
+<small>COFFEE ADVERTISEMENT</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Creative Design.jpeg" alt="Creative Design">
+<small>CREATIVE DESIGN</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Shops Advertisement.png" alt="Shops Advertisement">
+<small>SHOPS ADVERTISEMENT</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Students Cards.jpeg" alt="Students Cards">
+<small>STUDENTS CARDS</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Thumnail.jpeg" alt="YouTube Thumbnail">
+<small>YOUTUBE THUMBNAIL</small>
+</div>
+
+<div class="portfolio-tile">
+<img src="Wedding Card.jpeg" alt="Wedding Card">
+<small>WEDDING CARD</small>
+</div>
+
+</div>
+
+<p class="portfolio-tip">
+These are examples of my creative design work.
+</p>
+
+</div>
+</section>
+
+<!-- ORDER FORM -->
+
+<section class="order-section" id="order">
+
+<div class="container order-layout">
+
+<div>
+
+<div class="section-label">
+LET'S CREATE SOMETHING
+</div>
+
+<h2>Request a Design</h2>
+
+<p class="order-info">
+Use the form to tell me what you need.
+Choose your design service and share your requirements.
+</p>
+
+<div class="privacy-note">
+<strong>Privacy First</strong><br>
+Your information will be included in your order message.
+Only provide details needed to discuss your design.
+</div>
+
+</div>
+
+<div class="form-shell">
+
+<h3>Place Your Order</h3>
+
+<p>
+Fill in the details below to order your favourite design.
+</p>
+
+<form id="orderForm">
+
+<label for="customerName">Full Name</label>
+
+<input
+type="text"
+id="customerName"
+placeholder="Enter your full name"
+required
+>
+
+<label for="customerPhone">WhatsApp Number</label>
+
+<input
+type="tel"
+id="customerPhone"
+placeholder="Enter your WhatsApp number"
+required
+>
+
+<label for="service">Select Design Service</label>
+
+<select id="service" required>
+
+<option value="">Choose a service</option>
+<option>Poster Design</option>
+<option>YouTube Thumbnail</option>
+<option>Social Media Post</option>
+<option>Advertisement Design</option>
+<option>Educational Design</option>
+<option>Business & Product Ads</option>
+<option>Custom Canva Design</option>
+<option>Other Design</option>
+
+</select>
+
+<label for="designDetails">Design Details</label>
+
+<textarea
+id="designDetails"
+placeholder="Describe the design you need..."
+required
+></textarea>
+
+<label for="deadline">Deadline</label>
+
+<input
+type="date"
+id="deadline"
+>
+
+<button type="submit">
+ORDER ON WHATSAPP
+</button>
+
+</form>
+
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-strip">
+
+<div class="container">
+
+<div class="section-label">
+ADEEBEXA DIGITAL
+</div>
+
+<h2>Let's turn your idea into a design.</h2>
+
+<p>Thank you for visiting my creative studio.</p>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container footer-inner">
+
+<span>
+© <span id="year"></span> Adeebexa Digital. All rights reserved.
+</span>
+
+<span>Designed with creativity ✦</span>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+// WHATSAPP ORDER SYSTEM
+
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name =
+    document.getElementById("customerName").value;
+
+    const phone =
+    document.getElementById("customerPhone").value;
+
+    const service =
+    document.getElementById("service").value;
+
+    const details =
+    document.getElementById("designDetails").value;
+
+    const deadline =
+    document.getElementById("deadline").value || "Not specified";
+
+    const message =
+
+    "NEW DESIGN ORDER - ADEEBEXA DIGITAL\n\n" +
+
+    "Customer Name: " + name + "\n" +
+
+    "Customer WhatsApp: " + phone + "\n" +
+
+    "Design Service: " + service + "\n" +
+
+    "Design Details: " + details + "\n" +
+
+    "Deadline: " + deadline;
+
+    // REPLACE WITH YOUR OWN WHATSAPP NUMBER
+
+    const whatsappNumber = "92XXXXXXXXXX";
+
+    const url =
+    "https://wa.me/" +
+    whatsappNumber +
+    "?text=" +
+    encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
